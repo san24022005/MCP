@@ -1,0 +1,13 @@
+
+[project]
+name = "calculator-mcp-learning"
+version = "0.1.0"
+description = "Learning MCP Client and Server"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp[cli]<2",
+    "ollama>=0.6.5",
+]
+
+[tool.uv]
+package = false
